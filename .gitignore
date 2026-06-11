@@ -1,0 +1,17 @@
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑工具
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# 本地编辑器缓存 (localStorage backups)
+# 组员编辑内容存于浏览器localStorage，不纳入版本控制
+
+# 依赖
+node_modules/
