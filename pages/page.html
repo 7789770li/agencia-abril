@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>四月旅行社 | Agencia de Viajes Abril</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="nav glass-nav scrolled" id="nav">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo" data-i18n="nav.logo">四月旅行社 <span>Abril</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="page.html?module=ecuador" data-i18n="nav.ecuador">厄瓜多尔概况</a>
+                <a href="page.html?module=destino" data-i18n="nav.destino">目的地</a>
+                <a href="page.html?module=itinerario" data-i18n="nav.itinerario">行程</a>
+                <a href="page.html?module=transporte" data-i18n="nav.transporte">交通</a>
+                <a href="page.html?module=alojamiento" data-i18n="nav.alojamiento">住宿美食</a>
+                <a href="page.html?module=actividades" data-i18n="nav.actividades">活动</a>
+                <a href="page.html?module=seguridad" data-i18n="nav.seguridad">旅行安保</a>
+                <a href="page.html?module=contacto" data-i18n="nav.contacto">联系</a>
+            </div>
+            <div class="nav-actions">
+                <div class="lang-switch" id="langSwitch">
+                    <span class="lang-option active" data-lang="zh">中</span><span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="es">ES</span><span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="en">EN</span><span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="fr">FR</span>
+                </div>
+                <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== PAGE HEADER ========== -->
+    <header class="page-header" id="pageHeader">
+        <a href="../index.html" class="back-link">← <span data-i18n="hero.scroll">返回首页</span></a>
+        <h1 id="pageTitle">模块标题</h1>
+        <p class="page-subtitle" id="pageSubtitle">模块副标题</p>
+    </header>
+
+    <!-- ========== DYNAMIC CONTENT AREA ========== -->
+    <main id="pageContent">
+        <!-- Content rendered dynamically by script.js -->
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>四月旅行社 <span>Agencia de Viajes Abril</span></h3>
+                <p data-i18n="footer.tagline">穿行赤道腹地，邂逅地球原始野性</p>
+                <p class="footer-es">Adéntrate en el corazón del ecuador y descubre la naturaleza salvaje del planeta</p>
+            </div>
+            <div class="footer-links">
+                <a href="page.html?module=ecuador" data-i18n="nav.ecuador">厄瓜多尔概况</a>
+                <a href="page.html?module=destino" data-i18n="nav.destino">目的地</a>
+                <a href="page.html?module=itinerario" data-i18n="nav.itinerario">行程</a>
+                <a href="page.html?module=transporte" data-i18n="nav.transporte">交通</a>
+                <a href="page.html?module=alojamiento" data-i18n="nav.alojamiento">住宿美食</a>
+                <a href="page.html?module=actividades" data-i18n="nav.actividades">活动</a>
+                <a href="page.html?module=seguridad" data-i18n="nav.seguridad">旅行安保</a>
+                <a href="page.html?module=contacto" data-i18n="nav.contacto">联系</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Agencia de Viajes Abril — 四月旅行社</p>
+                <p data-i18n="footer.project">Agencia de Viajes Abril — 四月旅行社</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/i18n.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>

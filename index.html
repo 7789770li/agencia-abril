@@ -7,29 +7,34 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
     <!-- ========== NAVIGATION ========== -->
     <nav class="nav glass-nav" id="nav">
         <div class="nav-inner">
-            <a href="#" class="nav-logo" data-i18n="nav.logo">四月旅行社 <span>Abril</span></a>
-            <div class="nav-links">
-                <a href="#destino" data-i18n="nav.destino">目的地</a>
-                <a href="#itinerario" data-i18n="nav.itinerario">行程</a>
-                <a href="#transporte" data-i18n="nav.transporte">交通</a>
-                <a href="#alojamiento" data-i18n="nav.alojamiento">住宿</a>
-                <a href="#actividades" data-i18n="nav.actividades">活动</a>
-                <a href="#seguridad" data-i18n="nav.seguridad">安全</a>
-                <a href="#contacto" data-i18n="nav.contacto">联系</a>
+            <a href="index.html" class="nav-logo" data-i18n="nav.logo">四月旅行社 <span>Abril</span></a>
+            <div class="nav-links" id="navLinks">
+                <a href="pages/page.html?module=ecuador" data-i18n="nav.ecuador">厄瓜多尔概况</a>
+                <a href="pages/page.html?module=destino" data-i18n="nav.destino">目的地</a>
+                <a href="pages/page.html?module=itinerario" data-i18n="nav.itinerario">行程</a>
+                <a href="pages/page.html?module=transporte" data-i18n="nav.transporte">交通</a>
+                <a href="pages/page.html?module=alojamiento" data-i18n="nav.alojamiento">住宿美食</a>
+                <a href="pages/page.html?module=actividades" data-i18n="nav.actividades">活动</a>
+                <a href="pages/page.html?module=seguridad" data-i18n="nav.seguridad">旅行安保</a>
+                <a href="pages/page.html?module=contacto" data-i18n="nav.contacto">联系</a>
             </div>
             <div class="nav-actions">
-                <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+                <div class="lang-switch" id="langSwitch">
                     <span class="lang-option active" data-lang="zh">中</span>
-                    <span class="lang-divider">/</span>
+                    <span class="lang-divider">|</span>
                     <span class="lang-option" data-lang="es">ES</span>
-                </button>
+                    <span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="en">EN</span>
+                    <span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="fr">FR</span>
+                </div>
                 <button class="nav-toggle" id="navToggle" aria-label="Menu">
                     <span></span><span></span><span></span>
                 </button>
@@ -39,14 +44,12 @@
 
     <!-- ========== HERO SECTION ========== -->
     <section class="hero" id="hero">
-        <!-- Carousel background -->
         <div class="hero-carousel">
             <div class="hero-slide active" style="background-image: url('hero-1.jpg');"></div>
             <div class="hero-slide" style="background-image: url('hero-2.jpg');"></div>
             <div class="hero-slide" style="background-image: url('hero-3.jpg');"></div>
         </div>
         <div class="hero-overlay"></div>
-        <!-- Carousel indicators -->
         <div class="hero-carousel-dots">
             <span class="carousel-dot active" data-index="0"></span>
             <span class="carousel-dot" data-index="1"></span>
@@ -67,8 +70,8 @@
                 <p class="hero-tagline" data-i18n="hero.tagline">穿行赤道腹地，邂逅地球原始野性</p>
                 <p class="hero-tagline-es">Adéntrate en el corazón del ecuador y descubre la naturaleza salvaje del planeta</p>
                 <div class="hero-cta">
-                    <a href="#destino" class="btn btn-glass-primary" data-i18n="hero.cta">探索旅程</a>
-                    <a href="#itinerario" class="btn btn-glass-outline" data-i18n="hero.cta2">查看行程</a>
+                    <a href="#modules" class="btn btn-glass-primary" data-i18n="hero.cta">探索旅程</a>
+                    <a href="pages/page.html?module=itinerario" class="btn btn-glass-outline" data-i18n="hero.cta2">查看行程</a>
                 </div>
             </div>
         </div>
@@ -80,468 +83,87 @@
         </div>
     </section>
 
-    <!-- ========== DESTINO SECTION ========== -->
-    <section class="section destino" id="destino" data-module="destino">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">01</span>
-                <h2 class="section-title" data-i18n="destino.title">四大核心目的地</h2>
-                <p class="section-subtitle" data-i18n="destino.subtitle">一次旅程，穿越赤道，打卡厄瓜多尔最精华的四大旅行地标</p>
-            </div>
-            <div class="destino-grid">
-                <div class="destino-card reveal" data-delay="0">
-                    <div class="destino-card-img" style="background-image: url('quito.jpg');">
-                        <div class="destino-card-tag">Quito</div>
-                    </div>
-                    <div class="destino-card-content">
-                        <h3 data-i18n="destino.card1.title">基多老城</h3>
-                        <p data-i18n="destino.card1.desc">联合国世界文化遗产，拉丁美洲保存最完好的殖民时期历史中心</p>
-                    </div>
-                </div>
-                <div class="destino-card reveal" data-delay="150">
-                    <div class="destino-card-img" style="background-image: url('mitad-del-mundo.jpg');">
-                        <div class="destino-card-tag">Mitad del Mundo</div>
-                    </div>
-                    <div class="destino-card-content">
-                        <h3 data-i18n="destino.card2.title">赤道纪念碑</h3>
-                        <p data-i18n="destino.card2.desc">唯一横跨南北半球的标志性地标，体验双脚分踏两个半球的奇妙</p>
-                    </div>
-                </div>
-                <div class="destino-card reveal" data-delay="300">
-                    <div class="destino-card-img" style="background-image: url('amazonas.jpg');">
-                        <div class="destino-card-tag">Amazonas</div>
-                    </div>
-                    <div class="destino-card-content">
-                        <h3 data-i18n="destino.card3.title">亚马逊雨林</h3>
-                        <p data-i18n="destino.card3.desc">地球之肺腹地，Yasuní生物圈保护区，全球生物多样性最丰富区域</p>
-                    </div>
-                </div>
-                <div class="destino-card reveal" data-delay="450">
-                    <div class="destino-card-img" style="background-image: url('galapagos.jpg');">
-                        <div class="destino-card-tag">Galápagos</div>
-                    </div>
-                    <div class="destino-card-content">
-                        <h3 data-i18n="destino.card4.title">加拉帕戈斯群岛</h3>
-                        <p data-i18n="destino.card4.desc">物种进化天然实验室，达尔文灵感源泉，独一无二的野生动物天堂</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== ITINERARIO SECTION ========== -->
-    <section class="section itinerario" id="itinerario">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">02</span>
-                <h2 class="section-title" data-i18n="itinerario.title">七日行程概览</h2>
-                <p class="section-subtitle" data-i18n="itinerario.subtitle">从基多古城到亚马逊雨林深处，七天六夜沉浸式厄瓜多尔探索</p>
-            </div>
-            <div class="timeline">
-                <!-- Day 1 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <span class="timeline-day">D1</span>
-                    </div>
-                    <div class="timeline-card">
-                        <div class="timeline-card-header">
-                            <h3 data-i18n="itinerario.day1.title">抵达基多 · 欢迎晚宴</h3>
-                            <span class="timeline-card-es">Llegada a Quito y Bienvenida</span>
-                        </div>
-                        <ul>
-                            <li data-i18n="itinerario.day1.item1">搭乘国际航班飞往厄瓜多尔首都基多，享受专属机场接机服务</li>
-                            <li data-i18n="itinerario.day1.item2">前往酒店办理入住，休整放松，缓解长途飞行疲惫</li>
-                            <li data-i18n="itinerario.day1.item3">举办欢迎晚宴，品尝当地特色美食，领队讲解行程规则与安全须知</li>
-                            <li data-i18n="itinerario.day1.item4">自由休整，适应高原气候与时差，调整身心状态</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Day 2 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <span class="timeline-day">D2</span>
-                    </div>
-                    <div class="timeline-card">
-                        <div class="timeline-card-header">
-                            <h3 data-i18n="itinerario.day2.title">基多深度游：赤道纪念碑 & 老城人文</h3>
-                            <span class="timeline-card-es">Tour por Quito: Mitad del Mundo y Centro Histórico</span>
-                        </div>
-                        <ul>
-                            <li data-i18n="itinerario.day2.item1">上午游览赤道纪念碑，体验横跨南北半球的独特仪式</li>
-                            <li data-i18n="itinerario.day2.item2">享用安第斯特色风味午餐</li>
-                            <li data-i18n="itinerario.day2.item3">下午漫游世界文化遗产基多老城区：国家誓言教堂 → Garcia Moreno街 → 主教宫 → 独立广场</li>
-                            <li data-i18n="itinerario.day2.item4">傍晚返回酒店，整理行李，为次日亚马逊雨林行程做好准备</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Day 3 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <span class="timeline-day">D3</span>
-                    </div>
-                    <div class="timeline-card">
-                        <div class="timeline-card-header">
-                            <h3 data-i18n="itinerario.day3.title">基多—科卡—亚马逊雨林探秘</h3>
-                            <span class="timeline-card-es">Quito – Coca – Entrada a la Selva Amazónica</span>
-                        </div>
-                        <ul>
-                            <li data-i18n="itinerario.day3.item1">清晨从基多乘车前往科卡小镇，沿途欣赏壮丽的安第斯山麓自然风光</li>
-                            <li data-i18n="itinerario.day3.item2">抵达科卡后换乘内河船只，深入亚马逊雨林腹地</li>
-                            <li data-i18n="itinerario.day3.item3">入住雨林特色木屋，当地向导讲解雨林环境与安全注意事项</li>
-                            <li data-i18n="itinerario.day3.item4">观赏绝美雨林日落</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Day 4-5 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <span class="timeline-day">D4-5</span>
-                    </div>
-                    <div class="timeline-card">
-                        <div class="timeline-card-header">
-                            <h3 data-i18n="itinerario.day45.title">亚马逊雨林深度探索</h3>
-                            <span class="timeline-card-es">Exploración Profunda de la Selva Amazónica</span>
-                        </div>
-                        <ul>
-                            <li data-i18n="itinerario.day45.item1">攀登雨林树冠观景塔，高空俯瞰万亩原始雨林，观测珍稀热带鸟类</li>
-                            <li data-i18n="itinerario.day45.item2">探访鹦鹉粘土保护区，观赏成群野生鹦鹉集体觅食的自然奇观</li>
-                            <li data-i18n="itinerario.day45.item3">走进原住民部落，沉浸式体验印第安民俗、传统手工艺、部落歌舞文化</li>
-                            <li data-i18n="itinerario.day45.item4">独木舟河道探秘、夜间雨林巡猎，寻找凯门鳄、树蛙等独特夜行生物</li>
-                        </ul>
-                    </div>
-                </div>
-                <!-- Day 6-7 -->
-                <div class="timeline-item reveal">
-                    <div class="timeline-marker">
-                        <span class="timeline-day">D6-7</span>
-                    </div>
-                    <div class="timeline-card">
-                        <div class="timeline-card-header">
-                            <h3 data-i18n="itinerario.day67.title">雨林返程 · 返回基多 · 自由行 · 圆满返程</h3>
-                            <span class="timeline-card-es">Retorno a Quito · Tiempo Libre · Regreso Final</span>
-                        </div>
-                        <ul>
-                            <li data-i18n="itinerario.day67.item1">乘船离开雨林返回科卡，搭乘内陆航班飞回基多</li>
-                            <li data-i18n="itinerario.day67.item2">酒店休整放松，自由采购旅行物资与厄瓜多尔特色伴手礼 (La Mariscal Artisan Market)</li>
-                            <li data-i18n="itinerario.day67.item3">整理行李，专属专车接送至基多国际机场</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== TRANSPORTE SECTION ========== -->
-    <section class="section transporte" id="transporte" data-module="transporte">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">03</span>
-                <h2 class="section-title" data-i18n="transporte.title">交通方式</h2>
-                <p class="section-subtitle" data-i18n="transporte.subtitle">全程无缝衔接，从国际航班到雨林独木舟，立体交通网络覆盖</p>
-            </div>
-            <div class="transport-grid">
-                <div class="transport-card reveal" data-delay="0">
-                    <div class="transport-icon-wrap">
-                        <div class="transport-icon">✈️</div>
-                    </div>
-                    <h3 data-i18n="transporte.card1.title">国际航班</h3>
-                    <p data-i18n="transporte.card1.desc">从全球主要城市直飞或转机至基多国际机场 (UIO)，合作航司包括 Iberia、KLM、LATAM 等</p>
-                </div>
-                <div class="transport-card reveal" data-delay="150">
-                    <div class="transport-icon-wrap">
-                        <div class="transport-icon">🚗</div>
-                    </div>
-                    <h3 data-i18n="transporte.card2.title">私人专车</h3>
-                    <p data-i18n="transporte.card2.desc">基多市区及城际交通配备高端私车与专业司机，安第斯山麓风光尽收眼底</p>
-                </div>
-                <div class="transport-card reveal" data-delay="300">
-                    <div class="transport-icon-wrap">
-                        <div class="transport-icon">🛶</div>
-                    </div>
-                    <h3 data-i18n="transporte.card3.title">内河船只</h3>
-                    <p data-i18n="transporte.card3.desc">科卡至雨林段换乘动力船，深入亚马逊水系网络，体验独特的水路进入方式</p>
-                </div>
-                <div class="transport-card reveal" data-delay="450">
-                    <div class="transport-icon-wrap">
-                        <div class="transport-icon">🛩️</div>
-                    </div>
-                    <h3 data-i18n="transporte.card4.title">内陆航班</h3>
-                    <p data-i18n="transporte.card4.desc">雨林返程搭乘内陆航班，1小时快速返回基多，省时高效，空中俯瞰安第斯山脉</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== ALOJAMIENTO & GASTRONOMIA SECTION ========== -->
-    <section class="section alojamiento" id="alojamiento" data-module="alojamiento">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">04</span>
-                <h2 class="section-title" data-i18n="alojamiento.title">住宿与美食</h2>
-                <p class="section-subtitle" data-i18n="alojamiento.subtitle">从殖民风情精品酒店到雨林生态木屋，从安第斯传统美食到亚马逊特色风味</p>
-            </div>
-            <div class="aloja-split">
-                <!-- Accommodation -->
-                <div class="aloja-block reveal" data-delay="0">
-                    <div class="aloja-icon-block">🏨</div>
-                    <h3 data-i18n="alojamiento.acco.title">精选住宿</h3>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.acco.hotel1">Casa Gangotena 历史精品酒店</h4>
-                        <span class="aloja-tag" data-i18n="alojamiento.acco.nights1">基多 · 2晚</span>
-                        <p data-i18n="alojamiento.acco.hotel1desc">殖民风格建筑，现代舒适设施，安第斯山脉全景屋顶露台，步行可达各大景点</p>
-                    </div>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.acco.hotel2">Napo Wildlife Center 生态 Lodge</h4>
-                        <span class="aloja-tag" data-i18n="alojamiento.acco.nights2">亚马逊雨林 · 3晚</span>
-                        <p data-i18n="alojamiento.acco.hotel2desc">传统材料建造的丛林木屋，开放式观景阳台，太阳能供电，雨水收集系统</p>
-                    </div>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.acco.hotel3">基多精品酒店（返程休整）</h4>
-                        <span class="aloja-tag" data-i18n="alojamiento.acco.nights3">基多 · 1晚</span>
-                        <p data-i18n="alojamiento.acco.hotel3desc">最后一晚舒适休整，整理行装，准备返程</p>
-                    </div>
-                </div>
-                <!-- Gastronomy -->
-                <div class="aloja-block reveal" data-delay="300">
-                    <div class="aloja-icon-block">🍽️</div>
-                    <h3 data-i18n="alojamiento.gastro.title">美食体验</h3>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.gastro.meal1">欢迎晚宴</h4>
-                        <p data-i18n="alojamiento.gastro.meal1desc">品尝厄瓜多尔地道菜肴：Locro de Papa安第斯浓汤、Ceviche de Chochos酸橘汁腌菜</p>
-                    </div>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.gastro.meal2">安第斯风味午餐</h4>
-                        <p data-i18n="alojamiento.gastro.meal2desc">Hornado慢烤猪肉配玉米饼、Empanadas de Viento炸奶酪面饼等高地特色</p>
-                    </div>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.gastro.meal3">亚马逊特色风味</h4>
-                        <p data-i18n="alojamiento.gastro.meal3desc">Maito de Pescado蕉叶烤鱼、热带水果盛宴、亚马逊河畔日落晚餐</p>
-                    </div>
-                    <div class="aloja-item">
-                        <h4 data-i18n="alojamiento.gastro.meal4">全程可持续餐饮</h4>
-                        <p data-i18n="alojamiento.gastro.meal4desc">优先选用本地有机食材，支持社区农业，践行绿色餐饮理念</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== ACTIVIDADES SECTION ========== -->
-    <section class="section actividades" id="actividades" data-module="actividades">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">05</span>
-                <h2 class="section-title" data-i18n="actividades.title">活动与体验</h2>
-                <p class="section-subtitle" data-i18n="actividades.subtitle">每一次探索都是与自然的深度对话，每一项活动都是文化的沉浸体验</p>
-            </div>
-            <div class="actividades-grid">
-                <div class="act-card reveal" data-delay="0">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #FDF5E6 0%, #F5E0D0 100%);">
-                        <div class="act-card-emoji">🌐</div>
-                        <h3 data-i18n="actividades.card1">赤道仪式体验</h3>
-                        <p data-i18n="actividades.card1desc">双脚分踏南北半球，领取赤道证书</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="100">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #F5E0D0 0%, #E8D5C8 100%);">
-                        <div class="act-card-emoji">🏛️</div>
-                        <h3 data-i18n="actividades.card2">基多老城漫游</h3>
-                        <p data-i18n="actividades.card2desc">世界文化遗产步行探索，殖民建筑巡礼</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="200">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #E8F0E0 0%, #C5D8C0 100%);">
-                        <div class="act-card-emoji">🌳</div>
-                        <h3 data-i18n="actividades.card3">树冠塔观景</h3>
-                        <p data-i18n="actividades.card3desc">40米高空俯瞰万亩雨林，珍稀鸟类观测</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="300">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #C5D8C0 0%, #B8D0B0 100%);">
-                        <div class="act-card-emoji">🦜</div>
-                        <h3 data-i18n="actividades.card4">鹦鹉保护区</h3>
-                        <p data-i18n="actividades.card4desc">观赏成群野生鹦鹉集体觅食的自然奇观</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="400">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #F0D5CB 0%, #E8B4A2 100%);">
-                        <div class="act-card-emoji">🏹</div>
-                        <h3 data-i18n="actividades.card5">原住民部落探访</h3>
-                        <p data-i18n="actividades.card5desc">沉浸式体验印第安民俗、传统手工艺与歌舞</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="500">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #E8B4A2 0%, #D4A574 100%);">
-                        <div class="act-card-emoji">🛶</div>
-                        <h3 data-i18n="actividades.card6">独木舟河道探秘</h3>
-                        <p data-i18n="actividades.card6desc">寻找粉红河豚、巨型水獭等亚马逊特有生物</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="600">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #D4C5B8 0%, #C5B8A8 100%);">
-                        <div class="act-card-emoji">🌙</div>
-                        <h3 data-i18n="actividades.card7">夜间雨林巡猎</h3>
-                        <p data-i18n="actividades.card7desc">寻找凯门鳄、树蛙、夜猴等独特夜行生物</p>
-                    </div>
-                </div>
-                <div class="act-card reveal" data-delay="700">
-                    <div class="act-card-front" style="background: linear-gradient(145deg, #FDF5E6 0%, #FAE8D8 100%);">
-                        <div class="act-card-emoji">⭐</div>
-                        <h3 data-i18n="actividades.card8">亚马逊星空观测</h3>
-                        <p data-i18n="actividades.card8desc">远离光污染，南半球星空的极致震撼</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== SEGURIDAD SECTION ========== -->
-    <section class="section seguridad" id="seguridad" data-module="seguridad">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">06</span>
-                <h2 class="section-title" data-i18n="seguridad.title">安全与保障</h2>
-                <p class="section-subtitle" data-i18n="seguridad.subtitle">全程守护，让每一次探索都安心无忧 — 专业保障，责任旅行</p>
-            </div>
-            <div class="seguridad-grid">
-                <div class="seg-card reveal" data-delay="0">
-                    <div class="seg-card-header">
-                        <span class="seg-icon">🛡️</span>
-                        <h3 data-i18n="seguridad.card1.title">全面旅行保险</h3>
-                    </div>
-                    <ul>
-                        <li data-i18n="seguridad.card1.li1">旅行取消保险 — 100%退款保障</li>
-                        <li data-i18n="seguridad.card1.li2">国际医疗保险 — 24/7全球覆盖</li>
-                        <li data-i18n="seguridad.card1.li3">直升机紧急医疗撤离</li>
-                        <li data-i18n="seguridad.card1.li4">行李丢失/被盗/损坏赔偿</li>
-                        <li data-i18n="seguridad.card1.li5">航班延误及行程中断保障</li>
-                    </ul>
-                </div>
-                <div class="seg-card reveal" data-delay="200">
-                    <div class="seg-card-header">
-                        <span class="seg-icon">🔒</span>
-                        <h3 data-i18n="seguridad.card2.title">安全协议体系</h3>
-                    </div>
-                    <ul>
-                        <li data-i18n="seguridad.card2.li1">持证专业当地向导全程陪同</li>
-                        <li data-i18n="seguridad.card2.li2">卫星电话 + GPS实时定位追踪</li>
-                        <li data-i18n="seguridad.card2.li3">24小时紧急联系热线</li>
-                        <li data-i18n="seguridad.card2.li4">急救包 + AED除颤仪配备</li>
-                        <li data-i18n="seguridad.card2.li5">天气预警系统 + 应急预案</li>
-                    </ul>
-                </div>
-                <div class="seg-card reveal" data-delay="400">
-                    <div class="seg-card-header">
-                        <span class="seg-icon">🌱</span>
-                        <h3 data-i18n="seguridad.card3.title">负责任旅游承诺</h3>
-                    </div>
-                    <ul>
-                        <li data-i18n="seguridad.card3.li1">零一次性塑料使用，全程环保</li>
-                        <li data-i18n="seguridad.card3.li2">2%收入捐赠亚马逊雨林保护</li>
-                        <li data-i18n="seguridad.card3.li3">雇佣当地向导，支持原住民社区</li>
-                        <li data-i18n="seguridad.card3.li4">严格遵循保护区生态规范</li>
-                        <li data-i18n="seguridad.card3.li5">优先采购本地有机食材与产品</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== MARKETING SECTION ========== -->
-    <section class="section marketing" id="marketing" data-module="marketing">
-        <div class="section-container">
-            <div class="section-header reveal">
-                <span class="section-number">07</span>
-                <h2 class="section-title" data-i18n="marketing.title">品牌与营销</h2>
-                <p class="section-subtitle" data-i18n="marketing.subtitle">四月旅行社 — 让每一次出发，都成为一首写给地球的情诗</p>
-            </div>
-            <div class="marketing-grid">
-                <div class="mark-card reveal" data-delay="0">
-                    <div class="mark-quote">"</div>
-                    <p class="mark-slogan" data-i18n="marketing.slogan">穿行赤道腹地，邂逅地球原始野性</p>
-                    <p class="mark-slogan-es">Adéntrate en el corazón del ecuador y descubre la naturaleza salvaje del planeta</p>
-                    <p class="mark-attr" data-i18n="marketing.attr">— 四月旅行社品牌口号</p>
-                </div>
-                <div class="mark-card reveal" data-delay="200">
-                    <h3 data-i18n="marketing.audience.title">🎯 目标受众</h3>
-                    <p data-i18n="marketing.audience.desc">25-55岁自然爱好者、文化探索者、摄影发烧友、蜜月旅行者 — 追求深度体验与个性化服务的高品质旅行者</p>
-                </div>
-                <div class="mark-card reveal" data-delay="400">
-                    <h3 data-i18n="marketing.channels.title">📱 数字渠道矩阵</h3>
-                    <div class="social-links">
-                        <a href="#" class="social-link">📷 Instagram</a>
-                        <a href="#" class="social-link">🎵 TikTok</a>
-                        <a href="#" class="social-link">📕 小红书</a>
-                        <a href="#" class="social-link">▶️ YouTube</a>
-                        <a href="#" class="social-link">🌐 官方网站</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========== CONTACTO SECTION ========== -->
-    <section class="section contacto" id="contacto" data-module="contacto">
+    <!-- ========== MODULES SECTION ========== -->
+    <section class="section" id="modules">
         <div class="section-container">
             <div class="section-header reveal">
                 <span class="section-number">✦</span>
-                <h2 class="section-title" data-i18n="contacto.title">联系我们</h2>
-                <p class="section-subtitle" data-i18n="contacto.subtitle">准备好开启你的厄瓜多尔梦幻旅程了吗？</p>
+                <h2 class="section-title" data-i18n="home.title">探索厄瓜多尔</h2>
+                <p class="section-subtitle" data-i18n="home.subtitle">点击以下模块，深入了解每一段旅程的精彩细节</p>
             </div>
-            <div class="contacto-grid reveal">
-                <div class="contacto-form-wrap">
-                    <form class="contacto-form" id="contactForm">
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label data-i18n="contacto.form.name">姓名</label>
-                                <input type="text" placeholder="Tu nombre" required>
-                            </div>
-                            <div class="form-group">
-                                <label data-i18n="contacto.form.email">邮箱</label>
-                                <input type="email" placeholder="tu@email.com" required>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label data-i18n="contacto.form.subject">主题</label>
-                            <input type="text" placeholder="Asunto">
-                        </div>
-                        <div class="form-group">
-                            <label data-i18n="contacto.form.message">留言</label>
-                            <textarea rows="5" placeholder="Tu mensaje..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" data-i18n="contacto.form.submit">发送消息</button>
-                    </form>
-                </div>
-                <div class="contacto-info">
-                    <div class="contacto-info-item">
-                        <span class="contacto-info-icon">📍</span>
-                        <div>
-                            <h4 data-i18n="contacto.info.address.title">地址</h4>
-                            <p>Quito, Ecuador<br>Calle de las Flores 123</p>
-                        </div>
+            <div class="modules-grid">
+                <!-- Ecuador Overview -->
+                <a href="pages/page.html?module=ecuador" class="module-card reveal" data-delay="0">
+                    <div class="module-card-icon">🇪🇨</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.ecuador.title">厄瓜多尔概况</h3>
+                        <p data-i18n="home.ecuador.desc">赤道之国 — 了解基多、文化、签证、航班等实用信息</p>
+                        <span class="module-card-link"><span data-i18n="home.ecuador.title">了解更多</span> <span class="module-card-link-arrow">→</span></span>
                     </div>
-                    <div class="contacto-info-item">
-                        <span class="contacto-info-icon">📧</span>
-                        <div>
-                            <h4 data-i18n="contacto.info.email.title">邮箱</h4>
-                            <p>info@agenciaabril-travel.com</p>
-                        </div>
+                </a>
+                <!-- Destinations -->
+                <a href="pages/page.html?module=destino" class="module-card reveal" data-delay="100">
+                    <div class="module-card-icon">📍</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.destino.title">四大核心目的地</h3>
+                        <p data-i18n="home.destino.desc">基多老城、赤道纪念碑、亚马逊雨林、加拉帕戈斯群岛</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
                     </div>
-                    <div class="contacto-info-item">
-                        <span class="contacto-info-icon">📱</span>
-                        <div>
-                            <h4 data-i18n="contacto.info.phone.title">电话 / WhatsApp</h4>
-                            <p>+593 99 123 4567</p>
-                        </div>
+                </a>
+                <!-- Itinerary -->
+                <a href="pages/page.html?module=itinerario" class="module-card reveal" data-delay="200">
+                    <div class="module-card-icon">📅</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.itinerario.title">七日行程概览</h3>
+                        <p data-i18n="home.itinerario.desc">从基多古城到亚马逊雨林，七天沉浸式厄瓜多尔探索</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
                     </div>
-                    <div class="contacto-info-item">
-                        <span class="contacto-info-icon">🕐</span>
-                        <div>
-                            <h4 data-i18n="contacto.info.hours.title">客服时间</h4>
-                            <p data-i18n="contacto.info.hours.text">周一至周日 9:00-21:00 (GMT-5)</p>
-                        </div>
+                </a>
+                <!-- Transport -->
+                <a href="pages/page.html?module=transporte" class="module-card reveal" data-delay="300">
+                    <div class="module-card-icon">✈️</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.transporte.title">交通方式</h3>
+                        <p data-i18n="home.transporte.desc">国际航班、私人专车、内河船只、内陆航班全覆盖</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
                     </div>
-                </div>
+                </a>
+                <!-- Accommodation & Food -->
+                <a href="pages/page.html?module=alojamiento" class="module-card reveal" data-delay="400">
+                    <div class="module-card-icon">🏨</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.alojamiento.title">住宿与美食</h3>
+                        <p data-i18n="home.alojamiento.desc">殖民精品酒店、雨林生态木屋、安第斯与亚马逊美食</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
+                    </div>
+                </a>
+                <!-- Activities -->
+                <a href="pages/page.html?module=actividades" class="module-card reveal" data-delay="500">
+                    <div class="module-card-icon">🎭</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.actividades.title">活动与体验</h3>
+                        <p data-i18n="home.actividades.desc">赤道仪式、树冠观景、原住民探访、夜间雨林巡猎</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
+                    </div>
+                </a>
+                <!-- Security & Platform -->
+                <a href="pages/page.html?module=seguridad" class="module-card reveal" data-delay="600">
+                    <div class="module-card-icon">🛡️</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.seguridad.title">旅行安保与平台服务</h3>
+                        <p data-i18n="home.seguridad.desc">全面保险、安全协议、客户服务、数字化营销矩阵</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
+                    </div>
+                </a>
+                <!-- Contact -->
+                <a href="pages/page.html?module=contacto" class="module-card reveal" data-delay="700">
+                    <div class="module-card-icon">📞</div>
+                    <div class="module-card-content">
+                        <h3 data-i18n="home.contacto.title">联系我们</h3>
+                        <p data-i18n="home.contacto.desc">多渠道沟通 — 开启你的厄瓜多尔梦幻旅程</p>
+                        <span class="module-card-link">了解更多 <span class="module-card-link-arrow">→</span></span>
+                    </div>
+                </a>
             </div>
         </div>
     </section>
@@ -555,28 +177,27 @@
                 <p class="footer-es">Adéntrate en el corazón del ecuador y descubre la naturaleza salvaje del planeta</p>
             </div>
             <div class="footer-links">
-                <a href="#destino" data-i18n="nav.destino">目的地</a>
-                <a href="#itinerario" data-i18n="nav.itinerario">行程</a>
-                <a href="#transporte" data-i18n="nav.transporte">交通</a>
-                <a href="#alojamiento" data-i18n="nav.alojamiento">住宿</a>
-                <a href="#actividades" data-i18n="nav.actividades">活动</a>
-                <a href="#seguridad" data-i18n="nav.seguridad">安全</a>
-                <a href="#contacto" data-i18n="nav.contacto">联系</a>
+                <a href="pages/page.html?module=ecuador" data-i18n="nav.ecuador">厄瓜多尔概况</a>
+                <a href="pages/page.html?module=destino" data-i18n="nav.destino">目的地</a>
+                <a href="pages/page.html?module=itinerario" data-i18n="nav.itinerario">行程</a>
+                <a href="pages/page.html?module=transporte" data-i18n="nav.transporte">交通</a>
+                <a href="pages/page.html?module=alojamiento" data-i18n="nav.alojamiento">住宿美食</a>
+                <a href="pages/page.html?module=actividades" data-i18n="nav.actividades">活动</a>
+                <a href="pages/page.html?module=seguridad" data-i18n="nav.seguridad">旅行安保</a>
+                <a href="pages/page.html?module=contacto" data-i18n="nav.contacto">联系</a>
             </div>
             <div class="footer-bottom">
                 <p>© 2026 Agencia de Viajes Abril — 四月旅行社</p>
-                <p data-i18n="footer.project">西班牙语外教课期末项目 · Proyecto Final de Turismo</p>
+                <p data-i18n="footer.project">Agencia de Viajes Abril — 四月旅行社</p>
             </div>
         </div>
     </footer>
 
     <!-- ========== EDITOR SYSTEM ========== -->
-    <!-- Floating gear button -->
     <button class="editor-fab" id="editorFab" title="组员编辑入口 / Acceso de Edición">
         <span class="editor-fab-icon">⚙️</span>
     </button>
 
-    <!-- Module Select Modal (no password) -->
     <div class="editor-modal-overlay" id="passwordModal">
         <div class="editor-modal glass-modal">
             <button class="editor-modal-close" id="passwordModalClose">&times;</button>
@@ -591,46 +212,28 @@
                 </p>
                 <div class="module-select-cards" id="moduleSelectCards">
                     <button class="module-select-card" data-module="destino">
-                        <span class="msc-icon">📍</span>
-                        <span class="msc-title">目的地简介</span>
-                        <span class="msc-member">组员一</span>
+                        <span class="msc-icon">📍</span><span class="msc-title">目的地简介</span><span class="msc-member">组员一</span>
                     </button>
                     <button class="module-select-card" data-module="transporte">
-                        <span class="msc-icon">✈️</span>
-                        <span class="msc-title">交通方式</span>
-                        <span class="msc-member">组员一</span>
+                        <span class="msc-icon">✈️</span><span class="msc-title">交通方式</span><span class="msc-member">组员一</span>
                     </button>
                     <button class="module-select-card" data-module="alojamiento">
-                        <span class="msc-icon">🏨</span>
-                        <span class="msc-title">住宿与餐饮</span>
-                        <span class="msc-member">组员二</span>
+                        <span class="msc-icon">🏨</span><span class="msc-title">住宿与餐饮</span><span class="msc-member">组员二</span>
                     </button>
                     <button class="module-select-card" data-module="actividades">
-                        <span class="msc-icon">🎭</span>
-                        <span class="msc-title">活动与文化</span>
-                        <span class="msc-member">组员三</span>
+                        <span class="msc-icon">🎭</span><span class="msc-title">活动与文化</span><span class="msc-member">组员三</span>
                     </button>
                     <button class="module-select-card" data-module="seguridad">
-                        <span class="msc-icon">🛡️</span>
-                        <span class="msc-title">安全与保障</span>
-                        <span class="msc-member">组员四</span>
-                    </button>
-                    <button class="module-select-card" data-module="marketing">
-                        <span class="msc-icon">📣</span>
-                        <span class="msc-title">品牌与营销</span>
-                        <span class="msc-member">组员四</span>
+                        <span class="msc-icon">🛡️</span><span class="msc-title">安全与保障</span><span class="msc-member">组员四</span>
                     </button>
                     <button class="module-select-card" data-module="contacto">
-                        <span class="msc-icon">📞</span>
-                        <span class="msc-title">联系方式</span>
-                        <span class="msc-member">组员四</span>
+                        <span class="msc-icon">📞</span><span class="msc-title">联系方式</span><span class="msc-member">组员四</span>
                     </button>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- Edit Panel Modal -->
     <div class="editor-modal-overlay" id="editPanelModal">
         <div class="editor-modal editor-panel-modal glass-modal">
             <button class="editor-modal-close" id="editPanelClose">&times;</button>
@@ -639,9 +242,7 @@
                 <h2 id="editPanelTitle">编辑模块</h2>
                 <p id="editPanelMember">组员</p>
             </div>
-            <div class="editor-modal-body" id="editPanelBody">
-                <!-- Dynamically filled by editor.js -->
-            </div>
+            <div class="editor-modal-body" id="editPanelBody"></div>
             <div class="editor-modal-footer">
                 <button class="btn btn-outline" id="editPanelReset">🔄 恢复默认 / Restaurar</button>
                 <button class="btn btn-primary" id="editPanelSave">💾 保存更改 / Guardar</button>
@@ -649,11 +250,10 @@
         </div>
     </div>
 
-    <!-- Toast Notification -->
     <div class="toast" id="toast"></div>
 
-    <script src="i18n.js"></script>
-    <script src="editor.js"></script>
-    <script src="script.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/editor.js"></script>
 </body>
 </html>
