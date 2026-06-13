@@ -218,13 +218,19 @@
                 <h3 class="page-section-title"><span class="section-icon">🏔️</span> ${d.ecuador.tourism}</h3>
                 <div class="highlight-box"><p>${d.ecuador.tourismDesc}</p></div>
                 <div class="highlight-box"><p>${d.ecuador.tourismTypes}</p></div>
+                <div class="info-grid" style="margin-top:2rem;">
+                    <div class="info-block" style="text-align:center;">
+                        <img src="../images/ecuador_quito.jpg" alt="Quito" style="width:100%;border-radius:12px;max-height:350px;object-fit:cover;" loading="lazy">
+                        <p style="margin-top:0.5rem;font-size:0.85rem;opacity:0.7;">Quito — Capital del Ecuador</p>
+                    </div>
+                </div>
             </div></section>
             <section class="page-section"><div class="page-section-inner">
                 <h3 class="page-section-title"><span class="section-icon">✈️</span> ${d.ecuador.flightsTitle}</h3>
                 <p style="text-align:center;margin-bottom:2rem;opacity:0.7;">${d.ecuador.flightsSubtitle}</p>
                 <div class="info-grid">
-                    <div class="flight-card"><h4>🛫 ${d.ecuador.flightTo}</h4><p>${d.ecuador.flightToDesc}</p></div>
-                    <div class="flight-card"><h4>🛬 ${d.ecuador.flightFrom}</h4><p>${d.ecuador.flightFromDesc}</p></div>
+                    <div class="flight-card"><h4>🛫 ${d.ecuador.flightTo}</h4><p>${d.ecuador.flightToDesc}</p><img src="../images/ecuador_flight_to.png" alt="${d.ecuador.flightTo}" style="width:100%;border-radius:8px;margin-top:1rem;" loading="lazy"></div>
+                    <div class="flight-card"><h4>🛬 ${d.ecuador.flightFrom}</h4><p>${d.ecuador.flightFromDesc}</p><img src="../images/ecuador_flight_from.png" alt="${d.ecuador.flightFrom}" style="width:100%;border-radius:8px;margin-top:1rem;" loading="lazy"></div>
                 </div>
             </div></section>`;
             break;
@@ -239,7 +245,6 @@
                     <div class="destino-card"><div class="destino-card-img" style="background-image:url('../quito.jpg');"><div class="destino-card-tag">Quito</div></div><div class="destino-card-content"><h3>${d.destino.card1.title}</h3><p>${d.destino.card1.desc}</p></div></div>
                     <div class="destino-card"><div class="destino-card-img" style="background-image:url('../mitad-del-mundo.jpg');"><div class="destino-card-tag">Mitad del Mundo</div></div><div class="destino-card-content"><h3>${d.destino.card2.title}</h3><p>${d.destino.card2.desc}</p></div></div>
                     <div class="destino-card"><div class="destino-card-img" style="background-image:url('../amazonas.jpg');"><div class="destino-card-tag">Amazonas</div></div><div class="destino-card-content"><h3>${d.destino.card3.title}</h3><p>${d.destino.card3.desc}</p></div></div>
-                    <div class="destino-card"><div class="destino-card-img" style="background-image:url('../galapagos.jpg');"><div class="destino-card-tag">Galápagos</div></div><div class="destino-card-content"><h3>${d.destino.card4.title}</h3><p>${d.destino.card4.desc}</p></div></div>
                 </div>
             </div></section>`;
             break;
@@ -284,17 +289,25 @@
                 <!-- Quito -->
                 <h3 class="page-section-title"><span class="section-icon">🏙️</span> ${d.alojamiento.quitoTitle}</h3>
                 <div class="highlight-box"><p>${d.alojamiento.quitoFood}</p></div>
-                <div class="info-grid">
-                    <div class="info-block"><h3>🍽️ ${d.alojamiento.urkoTitle}</h3><p>${d.alojamiento.urkoDesc}</p></div>
-                    <div class="info-block"><h3>🐟 ${d.alojamiento.cevicheriaTitle}</h3><p>${d.alojamiento.cevicheriaDesc}</p></div>
+                <div class="info-grid" style="margin-bottom:1rem;">
+                    <img src="../images/hotel_andean_food1.png" alt="安第斯美食" style="width:48%;border-radius:12px;object-fit:cover;max-height:250px;" loading="lazy">
+                    <img src="../images/hotel_andean_food2.png" alt="安第斯美食" style="width:48%;border-radius:12px;object-fit:cover;max-height:250px;" loading="lazy">
                 </div>
-                <div class="highlight-box" style="margin-top:2rem;"><h3>🏨 ${d.alojamiento.hotelQuitoTitle}</h3><p>${d.alojamiento.hotelQuitoDesc}</p></div>
+                <div class="info-grid">
+                    <div class="info-block"><h3>🍽️ ${d.alojamiento.urkoTitle}</h3><p>${d.alojamiento.urkoDesc}</p><img src="../images/hotel_urko_restaurant.png" alt="Urko Restaurant" style="width:100%;border-radius:12px;margin-top:1rem;max-height:280px;object-fit:cover;" loading="lazy"></div>
+                    <div class="info-block"><h3>🐟 ${d.alojamiento.cevicheriaTitle}</h3><p>${d.alojamiento.cevicheriaDesc}</p><img src="../images/hotel_cevicheria.png" alt="Cevichería" style="width:100%;border-radius:12px;margin-top:1rem;max-height:280px;object-fit:cover;" loading="lazy"></div>
+                </div>
+                <div class="highlight-box" style="margin-top:2rem;"><h3>🏨 ${d.alojamiento.hotelQuitoTitle}</h3><p>${d.alojamiento.hotelQuitoDesc}</p><img src="../images/hotel_casa_gangotena.png" alt="Casa Gangotena" style="width:100%;border-radius:12px;margin-top:1rem;max-height:350px;object-fit:cover;" loading="lazy"></div>
             </div></section>
             <section class="page-section"><div class="page-section-inner">
                 <!-- Amazon -->
                 <h3 class="page-section-title"><span class="section-icon">🌳</span> ${d.alojamiento.amazonTitle}</h3>
                 <div class="highlight-box"><p>${d.alojamiento.amazonFood}</p></div>
-                <div class="highlight-box" style="margin-top:2rem;"><h3>🏕️ ${d.alojamiento.hotelAmazonTitle}</h3><p>${d.alojamiento.hotelAmazonDesc}</p></div>
+                <div class="highlight-box" style="margin-top:2rem;"><h3>🏕️ ${d.alojamiento.hotelAmazonTitle}</h3><p>${d.alojamiento.hotelAmazonDesc}</p>
+                <div class="info-grid" style="margin-top:1rem;">
+                    <img src="../images/hotel_ecolodge1.png" alt="Eco-Lodge" style="width:48%;border-radius:12px;object-fit:cover;max-height:280px;" loading="lazy">
+                    <img src="../images/hotel_ecolodge2.png" alt="Eco-Lodge" style="width:48%;border-radius:12px;object-fit:cover;max-height:280px;" loading="lazy">
+                </div></div>
             </div></section>`;
             break;
 
@@ -326,15 +339,20 @@
             <section class="page-section"><div class="page-section-inner">
                 <h3 class="page-section-title"><span class="section-icon">🛡️</span> ${d.seguridad.insuranceTitle}</h3>
                 <p style="margin-bottom:2rem;font-size:0.9rem;">${d.seguridad.insuranceDesc}</p>
+                <div class="info-grid" style="margin-bottom:2rem;text-align:center;">
+                    <img src="../images/seg_insurance1.jpg" alt="Allianz Travel" style="height:60px;object-fit:contain;" loading="lazy">
+                    <img src="../images/seg_insurance2.jpg" alt="AXA" style="height:60px;object-fit:contain;" loading="lazy">
+                    <img src="../images/seg_insurance3.jpg" alt="Mapfre" style="height:60px;object-fit:contain;" loading="lazy">
+                </div>
                 <div class="seguridad-grid">
                     <div class="seg-card"><div class="seg-card-header"><span class="seg-icon">🛡️</span><h3>${d.seguridad.cancelTitle}</h3></div><ul>${insLi.map(l=>`<li>${l}</li>`).join('')}</ul></div>
-                    <div class="seg-card"><div class="seg-card-header"><span class="seg-icon">🧳</span><h3>${d.seguridad.luggageTitle}</h3></div><ul>${bagLi.map(l=>`<li>${l}</li>`).join('')}</ul></div>
+                    <div class="seg-card"><div class="seg-card-header"><span class="seg-icon">🧳</span><h3>${d.seguridad.luggageTitle}</h3></div><ul>${bagLi.map(l=>`<li>${l}</li>`).join('')}</ul><img src="../images/seg_luggage.jpg" alt="Luggage Insurance" style="width:100%;border-radius:8px;margin-top:1rem;max-height:180px;object-fit:cover;" loading="lazy"></div>
                     <div class="seg-card"><div class="seg-card-header"><span class="seg-icon">📋</span><h3>${d.seguridad.complaintTitle}</h3></div><ul>${compLi.map(l=>`<li>${l}</li>`).join('')}</ul></div>
                 </div>
             </div></section>
             <section class="page-section"><div class="page-section-inner">
                 <h3 class="page-section-title"><span class="section-icon">📞</span> ${d.seguridad.serviceTitle}</h3>
-                <div class="highlight-box"><p>${d.seguridad.serviceDesc}</p></div>
+                <div class="highlight-box"><p>${d.seguridad.serviceDesc}</p><img src="../images/seg_customer_service.jpg" alt="Customer Service" style="width:100%;border-radius:12px;margin-top:1rem;max-height:350px;object-fit:cover;" loading="lazy"></div>
             </div></section>
             <section class="page-section"><div class="page-section-inner">
                 <h3 class="page-section-title"><span class="section-icon">📣</span> ${d.seguridad.marketingTitle}</h3>
@@ -342,6 +360,10 @@
                 <div class="info-grid">
                     <div class="info-block"><h3>🌐 ${d.seguridad.websiteTitle}</h3><p>${d.seguridad.websiteDesc}</p></div>
                     <div class="info-block"><h3>📱 ${d.seguridad.socialTitle}</h3><p>${d.seguridad.instagram}</p><p>${d.seguridad.tiktok}</p><p>${d.seguridad.red}</p><p>${d.seguridad.youtube}</p></div>
+                </div>
+                <div class="info-grid" style="margin-top:1.5rem;text-align:center;">
+                    <div><img src="../images/seg_brand1.jpg" alt="Brand Partner" style="width:100%;border-radius:12px;max-height:250px;object-fit:cover;" loading="lazy"></div>
+                    <div><img src="../images/seg_brand2.avif" alt="Brand Partner" style="width:100%;border-radius:12px;max-height:250px;object-fit:cover;" loading="lazy"></div>
                 </div>
                 <div class="highlight-box" style="margin-top:2rem;"><h3>📰 ${d.seguridad.newsletterTitle}</h3><p>${d.seguridad.newsletter}</p></div>
             </div></section>

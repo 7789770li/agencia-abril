@@ -60,8 +60,6 @@
                 { key: 'destino.card2.desc', label: '卡片2 — 描述', type: 'textarea' },
                 { key: 'destino.card3.title', label: '卡片3 — 标题' },
                 { key: 'destino.card3.desc', label: '卡片3 — 描述', type: 'textarea' },
-                { key: 'destino.card4.title', label: '卡片4 — 标题' },
-                { key: 'destino.card4.desc', label: '卡片4 — 描述', type: 'textarea' },
             ]
         },
         transporte: {
